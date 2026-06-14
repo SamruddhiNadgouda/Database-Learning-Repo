@@ -1,0 +1,41 @@
+body{
+    margin-left: 20px;
+}
+h2{
+    text-align: center;
+    font-size: xx-large;
+    text-decoration: underline;
+    color: dodgerblue;
+}
+.chat{
+    background-color: aliceblue;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 15px;
+    border: 2px solid dodgerblue;
+    display: inline-block;
+}
+.msg{
+    font-style: italic;
+    font-weight: bolder;
+    font-size: large;
+}
+.msg button{
+    height: 2rem;
+    width: 4rem;
+    border-radius: 5px;
+    border: none;
+    background-color:deepskyblue;
+    margin: 0.5rem;
+    font-weight: bold;
+}
+.new-button{
+    height: 2rem;
+    width: 6rem;
+    border-radius: 5px;
+    border: none;
+    background-color: deepskyblue;
+    margin-left: 2rem;
+    font-weight: bold;
+
+}

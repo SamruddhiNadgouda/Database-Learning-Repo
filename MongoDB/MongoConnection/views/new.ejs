@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write new chat</title>
+    <style>
+        /* new chat */
+        body{
+            text-align: center;
+        }
+        h2{
+            color: dodgerblue;
+            text-decoration: underline;
+        }
+        .newChat input, textarea{
+            height: 2rem;
+            width: 20rem;
+            border-radius: 10px;
+            border: 1px solid blue;
+            padding-left: 1rem;
+            background-color: rgb(183, 222, 247);
+        }
+        .newChat textarea{
+            height: 10rem;
+        }
+        .newChat button{
+            height: 2rem;
+            width: 6rem;
+            border-radius: 10px;
+            background-color: rgb(59, 164, 229);
+            border: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>Write new chat..</h2>
+    <form class="newChat" method="post" action="/chats">
+        <input placeholder="Who are you?" name="from"/><br><br>
+        <textarea name="message">Write your message here..</textarea><br><br>
+        <input placeholder="Add receiver" name="to"><br><br><br>
+        <button>Create Chat</button>
+    </form>
+</body>
+</html>
